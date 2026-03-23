@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Escoge un color</title>
+<style>
+body {
+  text-align: center;
+  font-family: Arial;
+}
+
+.boton {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: inline-block;
+  margin: 15px;
+  cursor: pointer;
+}
+
+#mensaje {
+  margin-top: 30px;
+  font-size: 18px;
+  font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<h2>Escoge un color y recibe un mensaje 💖</h2>
+
+<div class="boton" style="background:red;" onclick="mostrar('Dios te ama profundamente ❤️')"></div>
+<div class="boton" style="background:blue;" onclick="mostrar('Dios te da paz en medio de todo 💙')"></div>
+<div class="boton" style="background:green;" onclick="mostrar('Dios renueva tu esperanza 💚')"></div>
+<div class="boton" style="background:yellow;" onclick="mostrar('Dios tiene propósito contigo 💛')"></div>
+<div class="boton" style="background:purple;" onclick="mostrar('Dios está contigo siempre 💜')"></div>
+
+<div id="mensaje"></div>
+
+<script>
+function mostrar(texto) {
+  document.getElementById("mensaje").innerText = texto;
+}
+</script>
+
+</body>
+</html>
